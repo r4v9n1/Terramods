@@ -7,3 +7,6 @@ This repository holds the **downloads only**: see [Releases](https://github.com/
 installer (`Terramods-Setup-<version>-win-x64.exe`), the portable zip and `SHA256SUMS.txt`.
 
 Terramods checks this page at startup and shows *Up to date* or *Update available* in its header.
+## License
+
+Terramods is MIT licensed, Copyright (c) 2026 R4V9N1: see [LICENSE](LICENSE). The installer and zip carry the license from 1.5.4 on.
