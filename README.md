@@ -1,12 +1,15 @@
-# Terramods
+# Runeskald Mod Manager
 
-Terramods is a Windows mod manager for Valheim by R4V9N1. It installs and updates mods from Thunderstore,
-Nexus Mods and Hexium and verifies every installed file.
+Runeskald Mod Manager (it was called Terramods) is a Windows mod manager for Valheim by R4V9N1. It installs and updates
+mods from Hexium, Thunderstore and Nexus Mods, and it can manage the mods on your own server over SFTP or FTPS.
 
 This repository holds the **downloads only**: see [Releases](https://github.com/r4v9n1/Terramods/releases) for the
-installer (`Terramods-Setup-<version>-win-x64.exe`), the portable zip and `SHA256SUMS.txt`.
+installer (`Terramods-Setup-<version>-win-x64.exe`), the same installer in a zip, and `SHA256SUMS.txt`. The files keep
+the old name so that installed copies can update themselves.
 
-Terramods checks this page at startup and shows *Up to date* or *Update available* in its header.
+The app checks this page at startup. Its header says that you are up to date, or that a new version is available to download.
+
 ## License
 
-Terramods is MIT licensed, Copyright (c) 2026 R4V9N1: see [LICENSE](LICENSE). The installer and zip carry the license from 1.5.4 on.
+Runeskald Mod Manager is MIT licensed, Copyright (c) 2026 R4V9N1: see [LICENSE](LICENSE). The installed app carries the
+license and the notices of the libraries it uses.
